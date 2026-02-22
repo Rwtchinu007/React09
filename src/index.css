@@ -1,0 +1,69 @@
+@import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+h1,p{
+  color: #fff;
+  font-size: 2rem;
+}
+.card{
+  background: linear-gradient(to bottom,rgb(172, 171, 171),black,grey,rgb(50, 48, 48));
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  height: 450px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 1rem;
+}
+.top{
+  height: 65%;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 0.5rem;
+}
+img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+.bottom{
+  height: 60%;
+  width: 100%;
+  /* background-color: #fff; */
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;  
+  gap: 0.5rem;
+}
+.bottom h1{
+  font-size: 2rem;
+  color: #ffffff;
+  font-weight: 600;
+
+}
+.bottom p{
+  font-size: 1rem;
+  font-weight: 500;
+}
+.bottom h2{
+  font-size: 1rem;
+  font-weight: 500;
+  color: #649bcb;
+}
